@@ -1,6 +1,6 @@
 from collections import Counter
 from functools import lru_cache
-from utils import perf_counter_deco
+from cli_string.utils import perf_counter_deco
 import argparse
 
 
@@ -28,6 +28,7 @@ def main() -> None:
     if args.file:
         try:
             with open(args.file, "r", encoding="utf-8") as file:
+                print("\n\n---Виконую читання з файлу---\n\n")
                 lines = file.readlines()
                 for line in lines:
                     count_chars_in_string(line.strip())
