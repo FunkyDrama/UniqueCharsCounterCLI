@@ -1,11 +1,11 @@
 [project]
 name = "cli_string"
-version = "0.1.0"
+version = "0.1.2"
 description = "This CLI tool analyzes a string or a file containing strings and outputs **only the characters that appear exactly once** in each line (case-insensitive). Additionally, it measures the execution time of the function call."
 authors = [
     {name = "Daniel Kravchenko",email = "daniel.kravchenko@protonmail.com"}
 ]
-readme = "README.md"
+readme = { file = "README.md", content-type = "text/markdown" }
 requires-python = ">=3.12"
 dependencies = [
     "pytest (>=8.4.1,<9.0.0)",
